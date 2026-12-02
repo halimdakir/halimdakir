@@ -13,7 +13,7 @@
 
 ## About Me
 
-I'm an **AI & Software Engineer** with professional experience in backend and full-stack development and an M.Sc. in Computer Science from the University of Gothenburg, with studies at Chalmers University of Technology.
+I'm an **AI & Software Engineer** with professional experience in backend and full-stack development and an M.Sc. in Computer Science from the University of Gothenburg | Chalmers University of Technology, Gothenburg Sweden.
 
 Naturally curious and analytical, I enjoy understanding how things work, solving complex problems and finding better ways to do things. I am always eager to learn, whether it involves technology or everyday life.
 
