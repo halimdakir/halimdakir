@@ -19,100 +19,79 @@ My current focus is on combining software engineering with artificial intelligen
 
 ## Technologies & Tools
 
-### Artificial Intelligence, Machine Learning & Data Science
+LLM integration · RAG · AI agents · MCP · Workflow automation
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=flat&logo=keras&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
+<table>
+  <tr>
+    <th align="left">AI &amp; ML</th>
+    <td>
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/python-dark.svg" width="30" height="30" alt="Python" title="Python">
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/scikitlearn-dark.svg" width="30" height="30" alt="scikit-learn" title="scikit-learn">
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/tensorflow-dark.svg" width="30" height="30" alt="TensorFlow" title="TensorFlow">
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/pandas-dark.svg" width="30" height="30" alt="pandas" title="pandas">
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/numpy-dark.svg" width="30" height="30" alt="NumPy" title="NumPy">
+    </td>
+  </tr>
+  <tr>
+    <th align="left">Backend &amp; IAM</th>
+    <td>
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/java-dark.svg" width="30" height="30" alt="Java" title="Java">
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/spring-dark.svg" width="30" height="30" alt="Spring Boot" title="Spring Boot">
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/cs.svg" width="30" height="30" alt="C#" title="C#">
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/dotnet.svg" width="30" height="30" alt="ASP.NET Core" title="ASP.NET Core">
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/keycloak.svg" width="30" height="30" alt="Keycloak" title="Keycloak">
+    </td>
+  </tr>
+  <tr>
+    <th align="left">Web &amp; mobile</th>
+    <td>
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/typescript.svg" width="30" height="30" alt="TypeScript" title="TypeScript">
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/react-dark.svg" width="30" height="30" alt="React" title="React">
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/javascript.svg" width="30" height="30" alt="JavaScript" title="JavaScript">
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/vuejs-dark.svg" width="30" height="30" alt="Vue.js" title="Vue.js">
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/flutter-dark.svg" width="30" height="30" alt="Flutter" title="Flutter">
+    </td>
+  </tr>
+  <tr>
+    <th align="left">Data &amp; events</th>
+    <td>
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/postgresql-dark.svg" width="30" height="30" alt="PostgreSQL" title="PostgreSQL">
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/sqlserver-dark.svg" width="30" height="30" alt="SQL Server" title="SQL Server">
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/mongodb.svg" width="30" height="30" alt="MongoDB" title="MongoDB">
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/redis-dark.svg" width="30" height="30" alt="Redis" title="Redis">
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/kafka.svg" width="30" height="30" alt="Apache Kafka" title="Apache Kafka">
+    </td>
+  </tr>
+  <tr>
+    <th align="left">Cloud &amp; DevOps</th>
+    <td>
+      <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Docker.svg" width="30" height="30" alt="Docker" title="Docker">
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/kubernetes.svg" width="30" height="30" alt="Kubernetes" title="Kubernetes">
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/azure-dark.svg" width="30" height="30" alt="Azure" title="Azure">
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/aws-dark.svg" width="30" height="30" alt="AWS" title="AWS">
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/linux-dark.svg" width="30" height="30" alt="Linux" title="Linux">
+    </td>
+  </tr>
+</table>
 
-### Applied AI & LLM Engineering
+<details>
+<summary>View all technologies, tools and interests</summary>
 
-![Generative AI](https://img.shields.io/badge/Generative_AI-412991?style=flat)
-![LLM Integration](https://img.shields.io/badge/LLM_Integration-344C6F?style=flat)
-![RAG](https://img.shields.io/badge/RAG-087E8B?style=flat)
-![AI Agents](https://img.shields.io/badge/AI_Agents-6D28D9?style=flat)
-![MCP](https://img.shields.io/badge/Model_Context_Protocol-475569?style=flat)
-![AI Evaluation](https://img.shields.io/badge/AI_Evaluation-9F1239?style=flat)
-![Automation](https://img.shields.io/badge/Workflow_Automation-15803D?style=flat)
+| Area | Technologies and concepts |
+| --- | --- |
+| Machine learning & data science | Python, scikit-learn, TensorFlow, Keras, pandas, NumPy, Jupyter |
+| Applied AI | Generative AI, LLM integration, retrieval-augmented generation (RAG), AI agents, Model Context Protocol (MCP), AI evaluation, workflow automation |
+| Backend & APIs | Java, Spring Boot, Java EE, Python, C#, ASP.NET Core, REST APIs, OpenAPI, GraphQL |
+| Web & mobile | TypeScript, React, JavaScript, Vue.js, Flutter |
+| Identity & security | Keycloak, OAuth 2.0, OpenID Connect, SAML, JWT, MFA, RBAC |
+| Databases & migrations | PostgreSQL, SQL Server, MongoDB, Redis, Liquibase, Flyway |
+| Messaging | Apache Kafka, ActiveMQ |
+| Cloud & infrastructure | Docker, Kubernetes, OpenShift, Rancher, Azure, AWS, Linux |
+| Testing & monitoring | JUnit, Mockito, Playwright, Grafana, Splunk, Dynatrace |
+| Version control | Git, GitHub, GitLab |
+| Systems programming interests | C, C++, Rust, IA-32 / x86-64 assembly |
 
-### Backend Development
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
-![Java EE](https://img.shields.io/badge/Java_EE-007396?style=flat)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat&logo=dotnet&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-009688?style=flat)
-![OpenAPI](https://img.shields.io/badge/OpenAPI-6BA539?style=flat&logo=openapiinitiative&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat&logo=graphql&logoColor=white)
-
-### Frontend & Cross-Platform Development
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat&logo=vuedotjs&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
-
-### Identity, Access Management & Security
-
-![Keycloak](https://img.shields.io/badge/Keycloak-4D4D4D?style=flat&logo=keycloak&logoColor=white)
-![OAuth 2.0](https://img.shields.io/badge/OAuth_2.0-344C6F?style=flat)
-![OpenID Connect](https://img.shields.io/badge/OpenID_Connect-F78C40?style=flat)
-![SAML](https://img.shields.io/badge/SAML-475569?style=flat)
-![JWT](https://img.shields.io/badge/JWT-333333?style=flat&logo=jsonwebtokens&logoColor=white)
-![MFA](https://img.shields.io/badge/MFA-087E8B?style=flat)
-![RBAC](https://img.shields.io/badge/RBAC-1E3A5F?style=flat)
-
-### Databases & Data Management
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
-![Liquibase](https://img.shields.io/badge/Liquibase-2962FF?style=flat)
-![Flyway](https://img.shields.io/badge/Flyway-CC0000?style=flat&logo=flyway&logoColor=white)
-
-### Messaging & Event-Driven Systems
-
-![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat&logo=apachekafka&logoColor=white)
-![ActiveMQ](https://img.shields.io/badge/ActiveMQ-D22128?style=flat)
-
-### Cloud, DevOps & Infrastructure
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
-![OpenShift](https://img.shields.io/badge/OpenShift-EE0000?style=flat&logo=redhatopenshift&logoColor=white)
-![Rancher](https://img.shields.io/badge/Rancher-0075A8?style=flat&logo=rancher&logoColor=white)
-![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-
-### Testing, Monitoring & Development Tools
-
-![JUnit](https://img.shields.io/badge/JUnit-25A162?style=flat&logo=junit5&logoColor=white)
-![Mockito](https://img.shields.io/badge/Mockito-78A641?style=flat)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat&logo=grafana&logoColor=white)
-![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat&logo=splunk&logoColor=white)
-![Dynatrace](https://img.shields.io/badge/Dynatrace-1496FF?style=flat&logo=dynatrace&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
-![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=flat&logo=gitlab&logoColor=white)
-
-### Systems & Low-Level Programming Interests
-
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=c%2B%2B&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white)
-![Assembly](https://img.shields.io/badge/IA--32_%2F_x86--64_Assembly-5E81AC?style=flat)
-
-
+</details>
 ---
 
 ## Let's Connect [   [LinkedIn](https://www.linkedin.com/in/halimdakir/)  ]
