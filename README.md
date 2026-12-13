@@ -118,4 +118,3 @@ My current focus is on combining software engineering with artificial intelligen
 ## Let's Connect [   [LinkedIn](https://www.linkedin.com/in/halimdakir/)  ]
 
 Open to professional opportunities, freelance projects, consulting and collaboration in AI engineering and software development.
-📍 Gothenburg, Sweden
