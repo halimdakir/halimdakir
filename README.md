@@ -17,100 +17,125 @@ My current focus is on combining software engineering with artificial intelligen
 
 ---
 
-Technologies & Tools
+## Technologies & Tools
+
 <table>
   <tr>
-    <th align="left">AI &amp; ML</th>
+    <th align="left">AI, ML &amp; data science</th>
     <td>
-      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/python-dark.svg" align="middle" width="30" height="30" alt="Python" title="Python">
-      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/scikitlearn-dark.svg" align="middle" width="30" height="30" alt="scikit-learn" title="scikit-learn">
-      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/tensorflow-dark.svg" align="middle" width="30" height="30" alt="TensorFlow" title="TensorFlow">
-      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/pandas-dark.svg" align="middle" width="30" height="30" alt="pandas" title="pandas">
-      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/numpy-dark.svg" align="middle" width="30" height="30" alt="NumPy" title="NumPy">
-      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/jupyter-auto.svg" align="middle" width="30" height="30" alt="Jupyter" title="Jupyter">
-      Keras
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/python-dark.svg" height="22" align="middle" alt="" title="Python">&nbsp;Python &nbsp;
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/scikitlearn-dark.svg" height="22" align="middle" alt="" title="Scikit-learn">&nbsp;Scikit-learn &nbsp;
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/tensorflow-dark.svg" height="22" align="middle" alt="" title="TensorFlow">&nbsp;TensorFlow &nbsp;
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/keras/keras-original.svg" height="22" align="middle" alt="" title="Keras">&nbsp;Keras &nbsp;
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/pandas-dark.svg" height="22" align="middle" alt="" title="Pandas">&nbsp;Pandas &nbsp;
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/numpy-dark.svg" height="22" align="middle" alt="" title="NumPy">&nbsp;NumPy &nbsp;
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/jupyter-auto.svg" height="22" align="middle" alt="" title="Jupyter">&nbsp;Jupyter
     </td>
   </tr>
   <tr>
-    <th align="left">Applied AI</th>
+    <th align="left">Applied AI &amp; LLMs</th>
     <td>
-      Generative AI · LLM integration · RAG · AI agents · MCP · AI evaluation · Workflow automation
+      <img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/sparkles.svg" height="22" align="middle" alt="" title="Generative AI">&nbsp;Generative&nbsp;AI &nbsp;
+      <img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/messages-square.svg" height="22" align="middle" alt="" title="LLM Integration">&nbsp;LLM&nbsp;Integration &nbsp;
+      <img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/search.svg" height="22" align="middle" alt="" title="RAG">&nbsp;RAG &nbsp;
+      <img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/bot.svg" height="22" align="middle" alt="" title="AI Agents">&nbsp;AI&nbsp;Agents &nbsp;
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/mcp-auto.svg" height="22" align="middle" alt="" title="MCP">&nbsp;MCP &nbsp;
+      <img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/clipboard-check.svg" height="22" align="middle" alt="" title="AI Evaluation">&nbsp;AI&nbsp;Evaluation &nbsp;
+      <img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/workflow.svg" height="22" align="middle" alt="" title="Workflow Automation">&nbsp;Workflow&nbsp;Automation
     </td>
   </tr>
   <tr>
-    <th align="left">Backend &amp; APIs</th>
+    <th align="left">Backend</th>
     <td>
-      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/java-dark.svg" align="middle" width="30" height="30" alt="Java" title="Java">
-      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/spring-dark.svg" align="middle" width="30" height="30" alt="Spring Boot" title="Spring Boot">
-      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/cs.svg" align="middle" width="30" height="30" alt="C#" title="C#">
-      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/dotnet.svg" align="middle" width="30" height="30" alt="ASP.NET Core" title="ASP.NET Core">
-      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/graphql-auto.svg" align="middle" width="30" height="30" alt="GraphQL" title="GraphQL">
-      Java EE · REST APIs · OpenAPI
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/java-dark.svg" height="22" align="middle" alt="" title="Java">&nbsp;Java &nbsp;
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/spring-dark.svg" height="22" align="middle" alt="" title="Spring Boot">&nbsp;Spring&nbsp;Boot &nbsp;
+      <img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/coffee.svg" height="22" align="middle" alt="" title="Java EE">&nbsp;Java&nbsp;EE &nbsp;
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/python-dark.svg" height="22" align="middle" alt="" title="Python">&nbsp;Python &nbsp;
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/cs.svg" height="22" align="middle" alt="" title="C#">&nbsp;C# &nbsp;
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/dotnet.svg" height="22" align="middle" alt="" title="ASP.NET Core">&nbsp;ASP.NET&nbsp;Core &nbsp;
+      <img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/cable.svg" height="22" align="middle" alt="" title="REST API">&nbsp;REST&nbsp;API &nbsp;
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/openapi/openapi-original.svg" height="22" align="middle" alt="" title="OpenAPI">&nbsp;OpenAPI &nbsp;
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/graphql-auto.svg" height="22" align="middle" alt="" title="GraphQL">&nbsp;GraphQL
     </td>
   </tr>
   <tr>
-    <th align="left">Web &amp; mobile</th>
+    <th align="left">Frontend &amp; cross-platform</th>
     <td>
-      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/typescript.svg" align="middle" width="30" height="30" alt="TypeScript" title="TypeScript">
-      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/react-dark.svg" align="middle" width="30" height="30" alt="React" title="React">
-      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/javascript.svg" align="middle" width="30" height="30" alt="JavaScript" title="JavaScript">
-      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/vuejs-dark.svg" align="middle" width="30" height="30" alt="Vue.js" title="Vue.js">
-      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/flutter-dark.svg" align="middle" width="30" height="30" alt="Flutter" title="Flutter">
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/typescript.svg" height="22" align="middle" alt="" title="TypeScript">&nbsp;TypeScript &nbsp;
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/react-dark.svg" height="22" align="middle" alt="" title="React">&nbsp;React &nbsp;
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/javascript.svg" height="22" align="middle" alt="" title="JavaScript">&nbsp;JavaScript &nbsp;
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/vuejs-dark.svg" height="22" align="middle" alt="" title="Vue.js">&nbsp;Vue.js &nbsp;
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/flutter-dark.svg" height="22" align="middle" alt="" title="Flutter">&nbsp;Flutter
     </td>
   </tr>
   <tr>
     <th align="left">Identity &amp; security</th>
     <td>
-      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/keycloak.svg" align="middle" width="30" height="30" alt="Keycloak" title="Keycloak">
-      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/jwt-auto.svg" align="middle" width="30" height="30" alt="JWT" title="JWT">
-      OAuth 2.0 · OpenID Connect · SAML · MFA · RBAC
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/keycloak.svg" height="22" align="middle" alt="" title="Keycloak">&nbsp;Keycloak &nbsp;
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oauth/oauth-original.svg" height="22" align="middle" alt="" title="OAuth 2.0">&nbsp;OAuth&nbsp;2.0 &nbsp;
+      <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/openid.svg" height="22" align="middle" alt="" title="OpenID Connect">&nbsp;OpenID&nbsp;Connect &nbsp;
+      <img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/id-card.svg" height="22" align="middle" alt="" title="SAML">&nbsp;SAML &nbsp;
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/jwt-auto.svg" height="22" align="middle" alt="" title="JWT">&nbsp;JWT &nbsp;
+      <img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/smartphone.svg" height="22" align="middle" alt="" title="MFA">&nbsp;MFA &nbsp;
+      <img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/shield-check.svg" height="22" align="middle" alt="" title="RBAC">&nbsp;RBAC
     </td>
   </tr>
   <tr>
-    <th align="left">Data &amp; messaging</th>
+    <th align="left">Databases &amp; data management</th>
     <td>
-      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/postgresql-dark.svg" align="middle" width="30" height="30" alt="PostgreSQL" title="PostgreSQL">
-      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/sqlserver-dark.svg" align="middle" width="30" height="30" alt="SQL Server" title="SQL Server">
-      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/mongodb.svg" align="middle" width="30" height="30" alt="MongoDB" title="MongoDB">
-      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/redis-dark.svg" align="middle" width="30" height="30" alt="Redis" title="Redis">
-      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/kafka.svg" align="middle" width="30" height="30" alt="Apache Kafka" title="Apache Kafka">
-      Liquibase · Flyway · ActiveMQ
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/postgresql-dark.svg" height="22" align="middle" alt="" title="PostgreSQL">&nbsp;PostgreSQL &nbsp;
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/sqlserver-dark.svg" height="22" align="middle" alt="" title="SQL Server">&nbsp;SQL&nbsp;Server &nbsp;
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/mongodb.svg" height="22" align="middle" alt="" title="MongoDB">&nbsp;MongoDB &nbsp;
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/redis-dark.svg" height="22" align="middle" alt="" title="Redis">&nbsp;Redis &nbsp;
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/liquibase/liquibase-original.svg" height="22" align="middle" alt="" title="Liquibase">&nbsp;Liquibase &nbsp;
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flyway/flyway-original.svg" height="22" align="middle" alt="" title="Flyway">&nbsp;Flyway
+    </td>
+  </tr>
+  <tr>
+    <th align="left">Messaging &amp; events</th>
+    <td>
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/kafka.svg" height="22" align="middle" alt="" title="Apache Kafka">&nbsp;Apache&nbsp;Kafka &nbsp;
+      <img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/mail-check.svg" height="22" align="middle" alt="" title="ActiveMQ">&nbsp;ActiveMQ
     </td>
   </tr>
   <tr>
     <th align="left">Cloud &amp; DevOps</th>
     <td>
-      <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Docker.svg" align="middle" width="30" height="30" alt="Docker" title="Docker">
-      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/kubernetes.svg" align="middle" width="30" height="30" alt="Kubernetes" title="Kubernetes">
-      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/openshift.svg" align="middle" width="30" height="30" alt="OpenShift" title="OpenShift">
-      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/rancher-auto.svg" align="middle" width="30" height="30" alt="Rancher" title="Rancher">
-      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/azure-dark.svg" align="middle" width="30" height="30" alt="Azure" title="Azure">
-      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/aws-dark.svg" align="middle" width="30" height="30" alt="AWS" title="AWS">
-      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/linux-dark.svg" align="middle" width="30" height="30" alt="Linux" title="Linux">
-      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/git-auto.svg" align="middle" width="30" height="30" alt="Git" title="Git">
-      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/github-auto.svg" align="middle" width="30" height="30" alt="GitHub" title="GitHub">
-      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/gitlab-auto.svg" align="middle" width="30" height="30" alt="GitLab" title="GitLab">
+      <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Docker.svg" height="22" align="middle" alt="" title="Docker">&nbsp;Docker &nbsp;
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/kubernetes.svg" height="22" align="middle" alt="" title="Kubernetes">&nbsp;Kubernetes &nbsp;
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/openshift.svg" height="22" align="middle" alt="" title="OpenShift">&nbsp;OpenShift &nbsp;
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/rancher-auto.svg" height="22" align="middle" alt="" title="Rancher">&nbsp;Rancher &nbsp;
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/azure-dark.svg" height="22" align="middle" alt="" title="Azure">&nbsp;Azure &nbsp;
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/aws-dark.svg" height="22" align="middle" alt="" title="AWS">&nbsp;AWS &nbsp;
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/linux-dark.svg" height="22" align="middle" alt="" title="Linux">&nbsp;Linux
     </td>
   </tr>
   <tr>
-    <th align="left">Testing &amp; monitoring</th>
+    <th align="left">Testing, monitoring &amp; tools</th>
     <td>
-      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/junit-auto.svg" align="middle" width="30" height="30" alt="JUnit" title="JUnit">
-      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/playwright-auto.svg" align="middle" width="30" height="30" alt="Playwright" title="Playwright">
-      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/grafana-auto.svg" align="middle" width="30" height="30" alt="Grafana" title="Grafana">
-      Mockito · Splunk · Dynatrace
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/junit-auto.svg" height="22" align="middle" alt="" title="JUnit">&nbsp;JUnit &nbsp;
+      <img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/flask-conical.svg" height="22" align="middle" alt="" title="Mockito">&nbsp;Mockito &nbsp;
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/playwright-auto.svg" height="22" align="middle" alt="" title="Playwright">&nbsp;Playwright &nbsp;
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/grafana-auto.svg" height="22" align="middle" alt="" title="Grafana">&nbsp;Grafana &nbsp;
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/splunk/splunk-original-wordmark.svg" height="22" align="middle" alt="" title="Splunk">&nbsp;Splunk &nbsp;
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dynatrace/dynatrace-original.svg" height="22" align="middle" alt="" title="Dynatrace">&nbsp;Dynatrace &nbsp;
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/git-auto.svg" height="22" align="middle" alt="" title="Git">&nbsp;Git &nbsp;
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/github-auto.svg" height="22" align="middle" alt="" title="GitHub">&nbsp;GitHub &nbsp;
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/gitlab-auto.svg" height="22" align="middle" alt="" title="GitLab">&nbsp;GitLab
     </td>
   </tr>
   <tr>
-    <th align="left">Systems interests</th>
+    <th align="left">Systems &amp; low-level interests</th>
     <td>
-      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/c.svg" align="middle" width="30" height="30" alt="C" title="C">
-      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/cpp.svg" align="middle" width="30" height="30" alt="C++" title="C++">
-      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/rust-auto.svg" align="middle" width="30" height="30" alt="Rust" title="Rust">
-      IA-32 / x86-64 assembly
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/c.svg" height="22" align="middle" alt="" title="C">&nbsp;C &nbsp;
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/cpp.svg" height="22" align="middle" alt="" title="C++">&nbsp;C++ &nbsp;
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/rust-auto.svg" height="22" align="middle" alt="" title="Rust">&nbsp;Rust &nbsp;
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/assembly.svg" height="22" align="middle" alt="" title="IA-32 / x86-64 Assembly">&nbsp;IA-32&nbsp;/&nbsp;x86-64&nbsp;Assembly
     </td>
   </tr>
 </table>
+
+
 ---
 
 ## Let's Connect [   [LinkedIn](https://www.linkedin.com/in/halimdakir/)  ]
