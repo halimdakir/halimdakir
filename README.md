@@ -12,20 +12,11 @@
 
 ## About Me
 
-I'm an **AI & Software Engineer** with professional experience in backend and full-stack development and an M.Sc. in Computer Science from the University of Gothenburg | Chalmers University of Technology, Gothenburg Sweden.
+I'm an **AI & Software Engineer** with professional experience in backend and full-stack development and an M.Sc. in Computer Science from the University of Gothenburg | Chalmers University of Technology - Gothenburg, Sweden.
 
 Naturally curious and analytical, I enjoy understanding how things work, solving complex problems and finding better ways to do things. I am always eager to learn, whether it involves technology or everyday life.
 
 My current focus is on combining software engineering with artificial intelligence to build practical, reliable and secure applications that help businesses automate workflows and make better use of their data.
-
-### Current Focus
-
-- Applied AI and AI Engineering
-- LLM Integration, RAG and AI Agents
-- Model Context Protocol (MCP)
-- Intelligent Workflow Automation
-- AI Evaluation, Reliability and Security
-- Software Architecture and Distributed Systems
 
 ---
 
@@ -41,7 +32,7 @@ My current focus is on combining software engineering with artificial intelligen
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
 
-### Applied AI & LLM Engineering — Current Focus
+### Applied AI & LLM Engineering
 
 ![Generative AI](https://img.shields.io/badge/Generative_AI-412991?style=flat)
 ![LLM Integration](https://img.shields.io/badge/LLM_Integration-344C6F?style=flat)
@@ -124,22 +115,6 @@ My current focus is on combining software engineering with artificial intelligen
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white)
 ![Assembly](https://img.shields.io/badge/IA--32_%2F_x86--64_Assembly-5E81AC?style=flat)
 
----
-
-## Education & Research
-
-**M.Sc. in Computer Science**  
-University of Gothenburg — Chalmers University of Technology
-
-Academic focus:
-
-Applied AI • Machine Learning • Deep Learning • Advanced Machine Learning • Data Mining • Software Engineering • Software Security • Cloud Computing • Systems Programming • Advanced Requirements Engineering
-
-**Master's Thesis**
-
-*Online Probability Recalibration for Machine Learning under Distribution Shift*
-
-Research focused on improving the reliability of machine learning systems through probability calibration, predictive uncertainty, distribution shift detection and systematic evaluation.
 
 ---
 
