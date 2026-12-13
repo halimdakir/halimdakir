@@ -4,9 +4,6 @@
   <a href="https://www.linkedin.com/in/halimdakir/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="mailto:halim.dakir@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
   <img src="https://komarev.com/ghpvc/?username=halimdakir&color=blue" alt="Profile Views"/>
 </p>
 
@@ -118,10 +115,7 @@ My current focus is on combining software engineering with artificial intelligen
 
 ---
 
-## Let's Connect
+## Let's Connect [   [LinkedIn](https://www.linkedin.com/in/halimdakir/)  ]
 
 Open to professional opportunities, freelance projects, consulting and collaboration in AI engineering and software development.
-
 📍 Gothenburg, Sweden
-
-[LinkedIn](https://www.linkedin.com/in/halimdakir/) | [Email](mailto:halim.dakir@gmail.com)
